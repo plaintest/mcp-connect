@@ -1,0 +1,61 @@
+{
+  "name": "@plaintest/mcp-connect",
+  "version": "0.0.9",
+  "description": "MCP server for iOS Simulator control and browser automation - unified toolkit for mobile and web testing",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "ios",
+    "simulator",
+    "browser",
+    "chrome",
+    "puppeteer",
+    "screenshot",
+    "automation",
+    "testing",
+    "idb",
+    "fb-idb",
+    "react-native",
+    "metro",
+    "model-context-protocol",
+    "ai",
+    "claude",
+    "cursor"
+  ],
+  "author": "George Al-Haddad",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Plaintest/plaintest-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Plaintest/plaintest-mcp/issues"
+  },
+  "homepage": "https://github.com/Plaintest/plaintest-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "puppeteer-core": "^21.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
