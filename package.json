@@ -1,10 +1,12 @@
 {
   "name": "@plaintest/mcp-connect",
-  "version": "0.0.9",
+  "version": "0.1.1",
   "description": "MCP server for iOS Simulator control and browser automation - unified toolkit for mobile and web testing",
   "type": "module",
   "main": "dist/index.js",
-  "bin": "dist/index.js",
+  "bin": {
+    "mcp-connect": "dist/index.js"
+  },
   "files": [
     "dist",
     "README.md",
@@ -41,7 +43,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/plaintest/mcp-connect.git"
+    "url": "git+https://github.com/plaintest/mcp-connect.git"
   },
   "bugs": {
     "url": "https://github.com/plaintest/mcp-connect/issues"
