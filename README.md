@@ -1,5 +1,13 @@
 # @plaintest/mcp-connect
 
+[![npm version](https://img.shields.io/npm/v/@plaintest/mcp-connect.svg)](https://www.npmjs.com/package/@plaintest/mcp-connect)
+[![npm downloads](https://img.shields.io/npm/dm/@plaintest/mcp-connect.svg)](https://www.npmjs.com/package/@plaintest/mcp-connect)
+[![npm downloads total](https://img.shields.io/npm/dt/@plaintest/mcp-connect.svg)](https://www.npmjs.com/package/@plaintest/mcp-connect)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/plaintest/mcp-connect.svg?style=social)](https://github.com/plaintest/mcp-connect)
+[![GitHub issues](https://img.shields.io/github/issues/plaintest/mcp-connect.svg)](https://github.com/plaintest/mcp-connect/issues)
+[![Node.js Version](https://img.shields.io/node/v/@plaintest/mcp-connect.svg)](https://nodejs.org)
+
 A Model Context Protocol (MCP) server that enables AI assistants to control iOS Simulators and automate browsers. Combines the power of `xcrun simctl`, `fb-idb`, and Puppeteer into a single unified server.
 
 ## Features
@@ -249,8 +257,8 @@ Grant Accessibility permissions:
 
 ```bash
 # Clone the repository
-git clone https://github.com/Plaintest/plaintest-mcp.git
-cd plaintest-mcp
+git clone https://github.com/plaintest/mcp-connect.git
+cd mcp-connect
 
 # Install dependencies
 npm install
@@ -271,4 +279,4 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Author
 
-George Al-Haddad - [Plaintest](https://github.com/Plaintest)
+George Al-Haddad - [Plaintest](https://github.com/plaintest)

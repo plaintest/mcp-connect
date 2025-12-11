@@ -41,12 +41,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Plaintest/plaintest-mcp.git"
+    "url": "https://github.com/plaintest/mcp-connect.git"
   },
   "bugs": {
-    "url": "https://github.com/Plaintest/plaintest-mcp/issues"
+    "url": "https://github.com/plaintest/mcp-connect/issues"
   },
-  "homepage": "https://github.com/Plaintest/plaintest-mcp#readme",
+  "homepage": "https://github.com/plaintest/mcp-connect#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
     "puppeteer-core": "^21.11.0"
